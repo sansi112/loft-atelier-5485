@@ -1,0 +1,6 @@
+﻿对象,来源与用途,证据及署名
+模型、材质、界面、动作、拟音,按题制作，工程内置或随包提供,逐文件见 contract_files.csv，无第三方素材署名
+Blender 4.5.3 LTS / Bfont,仅用内置字体，未分发软件或字体,https://www.blender.org/about/license/
+FFmpeg,编码工具，未分发程序,https://ffmpeg.org/legal.html
+Consolas,联系表时间码栅格化，未附字体,https://learn.microsoft.com/en-us/typography/fonts/font-faq
+图序还原,使用者按 requirements.txt 安装 NumPy 和 imagecodecs，未分发二进制库,https://numpy.org/doc/stable/license.html 及 https://github.com/cgohlke/imagecodecs

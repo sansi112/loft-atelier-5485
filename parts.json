@@ -1,0 +1,321 @@
+{
+  "project": "Loft",
+  "url": "https://github.com/sansi112/loft-atelier-5485/releases/download/v1.1/",
+  "parts": [
+    {
+      "name": "Loft_Film.zip",
+      "bytes": 26825752,
+      "sha256": "b653c4c9ba0bfa9df22fcca56ee6b1a7ce10ddfbd2b69a489c3d39280e151b64"
+    },
+    {
+      "name": "Loft_Project.zip",
+      "bytes": 6552925,
+      "sha256": "8e6facdb130d8bd7312748474812470b7e203e7c0698c73a41dd6c6ea88b30a2"
+    },
+    {
+      "name": "Loft_Review-546299d1.zip",
+      "bytes": 8548292,
+      "sha256": "546299de4c2d859c81ca5d232f10cdb5a11ce1c1f1c144be7ca1f9b5134e8fe9"
+    },
+    {
+      "name": "Loft_SH01_0001-0012.zip",
+      "bytes": 19333687,
+      "sha256": "1d382e3d0f1e1b17c415dfb3bd928a7288378431c600c48d160872e02bc9626a"
+    },
+    {
+      "name": "Loft_SH01_0013-0024.zip",
+      "bytes": 17966623,
+      "sha256": "a733a25c7b79862bb834ff534310930a91064933fa309b9fe2462013037df3b7"
+    },
+    {
+      "name": "Loft_SH01_0025-0036.zip",
+      "bytes": 15735470,
+      "sha256": "f7e11344bcc36bf4d12386fe54404e00c1c2d2f5c077e7d9cfbfe4126c67b58e"
+    },
+    {
+      "name": "Loft_SH01_0037-0048.zip",
+      "bytes": 13719085,
+      "sha256": "aa2a7e42ad89cebd1dd0cba586e0da43150ca2097f5c83d354d4c47f2a285f24"
+    },
+    {
+      "name": "Loft_SH01_0049-0060.zip",
+      "bytes": 12074719,
+      "sha256": "a278541ca00f5b0e7dd6d97c68184e49f51dca5825f6ba8f8dd59747c41c8204"
+    },
+    {
+      "name": "Loft_SH01_0061-0072.zip",
+      "bytes": 10556368,
+      "sha256": "7ba60037ace11b0fd2d9c639fd6c6c1be3898ee026836cde2cbcc951c7c4ddb5"
+    },
+    {
+      "name": "Loft_SH01_0073-0084.zip",
+      "bytes": 9733414,
+      "sha256": "82043aa6bf3345ffb68a42d4aa204fba9f0f998b20566261091e14d22e67934a"
+    },
+    {
+      "name": "Loft_SH01_0085-0096.zip",
+      "bytes": 9497270,
+      "sha256": "330d6c3560d6c831cf6ecb9a60b07c6c0829780e5b65670ccfc8860f875665ef"
+    },
+    {
+      "name": "Loft_SH01_0097-0108.zip",
+      "bytes": 9434180,
+      "sha256": "a1d19430b3b01498974e27ea00039639077ec795a2168e210d5bd568a668232e"
+    },
+    {
+      "name": "Loft_SH01_0109-0120.zip",
+      "bytes": 9388512,
+      "sha256": "5a93721c4d11f4b397c282766025cd18391d7a26b928839d7acbb8a226cb2e2b"
+    },
+    {
+      "name": "Loft_SH01_0121-0132.zip",
+      "bytes": 9333524,
+      "sha256": "e0646e2fad175628f8fb58c632c0823ddf94e75816882d3e362bf416b51b33d1"
+    },
+    {
+      "name": "Loft_SH01_0133-0144.zip",
+      "bytes": 9196039,
+      "sha256": "363d316215572b5c74bcdca254a498a226863b7f24abff54943caec6646eaa1a"
+    },
+    {
+      "name": "Loft_SH01_0145-0156.zip",
+      "bytes": 8981115,
+      "sha256": "bfeed41337c1103d0b4a8d383cc38f6ad67b50f72d8a70aff05000628026a971"
+    },
+    {
+      "name": "Loft_SH01_0157-0168.zip",
+      "bytes": 8714773,
+      "sha256": "eebbb70c48ebdb89775a5e85b53ea2de0066d3c6adda95443bf01042022a2d40"
+    },
+    {
+      "name": "Loft_SH01_0169-0180.zip",
+      "bytes": 8469881,
+      "sha256": "c64ace42af01aeaba8df3de2adb89c1d4aab52978bec5e1a32257208587fc9e0"
+    },
+    {
+      "name": "Loft_SH01_0181-0192.zip",
+      "bytes": 8168323,
+      "sha256": "4bb0f92fe75eb81c3ad6c5707ab60acd2dd721b9c5919297b36bf69a02b675ed"
+    },
+    {
+      "name": "Loft_SH01_0193-0204.zip",
+      "bytes": 7886545,
+      "sha256": "7af59cf4bb1dd92131cd3b08645f0f88c9442157a1fb169718e06d235eb49a27"
+    },
+    {
+      "name": "Loft_SH01_0205-0216.zip",
+      "bytes": 7568295,
+      "sha256": "7aa79a06b1ac88e5b9f7e7be367ae93f278f069b3d0a111499e0bc07531d982e"
+    },
+    {
+      "name": "Loft_SH01_0217-0228.zip",
+      "bytes": 7363340,
+      "sha256": "b50b980d6b52b370e0d86c76899a4638c8f07c8dcd9c11f705593ba859481d36"
+    },
+    {
+      "name": "Loft_SH01_0229-0240.zip",
+      "bytes": 7265049,
+      "sha256": "d77fd8f708a88f0eb58ad1b3aae209a071f9c4aec5a8f1e73a9ed5af82812f11"
+    },
+    {
+      "name": "Loft_SH02_0001-0012.zip",
+      "bytes": 7935891,
+      "sha256": "dd83f7871381b682e6e99b6b573751a67f00bc04a57dc78b2e7f3c459ed8790f"
+    },
+    {
+      "name": "Loft_SH02_0013-0024.zip",
+      "bytes": 7977412,
+      "sha256": "98bf7e2032e9a45b74433141604a8834c11723eea9f735121333bd4821cc5b8f"
+    },
+    {
+      "name": "Loft_SH02_0025-0036.zip",
+      "bytes": 7926109,
+      "sha256": "bac040a14565dcdedf680e07610affe6eb2c04c6f3b88f261e1e670f1e15f791"
+    },
+    {
+      "name": "Loft_SH02_0037-0048.zip",
+      "bytes": 7976139,
+      "sha256": "fc432ef7663149e069b41c362771a7711a510e23197076dd44713a3c7d5e4a26"
+    },
+    {
+      "name": "Loft_SH02_0049-0060.zip",
+      "bytes": 7970835,
+      "sha256": "a4297eed39f5e67ead651a9ca5106690679b4cb9d8b2d8ab24d99b556b3059a3"
+    },
+    {
+      "name": "Loft_SH02_0061-0072.zip",
+      "bytes": 7932345,
+      "sha256": "5eff6f8346f3e86a148e6a4aa8e4e07f73a910af4135b55d4585e430350d9588"
+    },
+    {
+      "name": "Loft_SH02_0073-0084.zip",
+      "bytes": 8003491,
+      "sha256": "3e4dad7f9fef3830ccc8cf495de7f5f739bf9dcbbc27e289f73eb07390c7ec27"
+    },
+    {
+      "name": "Loft_SH02_0085-0096.zip",
+      "bytes": 7969831,
+      "sha256": "974442b12623c99d3a1db2ac88c2a261ba1af97f0117fd5d130c443fdaa37880"
+    },
+    {
+      "name": "Loft_SH02_0097-0108.zip",
+      "bytes": 8014272,
+      "sha256": "d91d46869a1ef88261fb79b09ab51c73691190d558cc6d8608d77a2c0f49d3f8"
+    },
+    {
+      "name": "Loft_SH02_0109-0120.zip",
+      "bytes": 8097892,
+      "sha256": "1ed1c5fa3ceca46e639ecf552b78358a888e590e950299ec9c0856686e1f06ae"
+    },
+    {
+      "name": "Loft_SH02_0121-0132.zip",
+      "bytes": 8028086,
+      "sha256": "15b0b29c13d245e165587eb6f3c36710fa79ece5657c9e2e5a3bbdc97a58f1bc"
+    },
+    {
+      "name": "Loft_SH02_0133-0144.zip",
+      "bytes": 8093377,
+      "sha256": "d12e22415ea8d17f73ed741b6b54b63b3edc5c56d56d4f55227c258185d43c14"
+    },
+    {
+      "name": "Loft_SH02_0145-0156.zip",
+      "bytes": 8124608,
+      "sha256": "45fb35f6b7ef98bbedad939277bb805538ae5ecff45b8b368877aafcc2a15346"
+    },
+    {
+      "name": "Loft_SH02_0157-0168-194c8341.zip",
+      "bytes": 8126805,
+      "sha256": "194c834584539af097d0b65f5469bd088f002c188e9c02b3f21b48b2b5b907d8"
+    },
+    {
+      "name": "Loft_SH02_0169-0180.zip",
+      "bytes": 7920659,
+      "sha256": "27e9a99cb9bbb21cb864ede3e97b397058b7c59681036ede3f0619b2d0838288"
+    },
+    {
+      "name": "Loft_SH02_0181-0192-ff528621.zip",
+      "bytes": 8018656,
+      "sha256": "ff52862bd2328aa29dd3c2cf5ad0b2d854702e0e6fe8c3f03cec63c6c5642838"
+    },
+    {
+      "name": "Loft_SH02_0193-0204.zip",
+      "bytes": 8396812,
+      "sha256": "7e05b84d66909bee5760cc9f001ae74736e330106f895811ee6da17448345a0f"
+    },
+    {
+      "name": "Loft_SH02_0205-0216.zip",
+      "bytes": 8597405,
+      "sha256": "eda57707eac00b56c753d6b1a2450b9e9c15b75e3a6ee1905a3e2a9d9a1d74d3"
+    },
+    {
+      "name": "Loft_SH02_0217-0228.zip",
+      "bytes": 8434627,
+      "sha256": "a3191d58f927be07a87607709391e175d1d63d91c1dfee7fe8157217dfee34d0"
+    },
+    {
+      "name": "Loft_SH02_0229-0240.zip",
+      "bytes": 8462000,
+      "sha256": "d9b478cf849c2f94d53dfff07352000aa0d8e8dbbc183ecc497fdecec0d3750a"
+    },
+    {
+      "name": "Loft_SH03_0001-0012.zip",
+      "bytes": 8406760,
+      "sha256": "4cb237feb24b4712ec278ac309d8fdaf22631a2fbd17008d2ff5be67e12d2f77"
+    },
+    {
+      "name": "Loft_SH03_0013-0024.zip",
+      "bytes": 8435091,
+      "sha256": "807b18c89841b85ae8814d42955f2d1ff089eeda33d01b22cb12a5d71e56e5a3"
+    },
+    {
+      "name": "Loft_SH03_0025-0036.zip",
+      "bytes": 8474070,
+      "sha256": "4999e218b01350169971cf664ee0f01560f7ba16bab9e3870a575c1314ed1000"
+    },
+    {
+      "name": "Loft_SH03_0037-0048.zip",
+      "bytes": 8294588,
+      "sha256": "0b463d7cdef5c2abe8972023a3594e93fd6526191b79794c0282b4d0d9d8e360"
+    },
+    {
+      "name": "Loft_SH03_0049-0060-5e0a2a11.zip",
+      "bytes": 8020765,
+      "sha256": "5e0a2a1b370c0a1db41c8b1f15241b0947e12892584ed5dbf75eb91814070140"
+    },
+    {
+      "name": "Loft_SH03_0061-0072.zip",
+      "bytes": 7778157,
+      "sha256": "e11a6560a426c2929ff45095a723f06ab0b791bc535390a5817fc9cb56e2f135"
+    },
+    {
+      "name": "Loft_SH03_0073-0084.zip",
+      "bytes": 7787136,
+      "sha256": "abcdc918c7a08bba7f22ddd327f81015f24f6e85dac505fe4a7f62ffcaa63f7f"
+    },
+    {
+      "name": "Loft_SH03_0085-0096.zip",
+      "bytes": 7658132,
+      "sha256": "e56e2d8241a195fda4d4508cec088beeea28daa6b4df86d658fcca7029a6ec6c"
+    },
+    {
+      "name": "Loft_SH03_0097-0108.zip",
+      "bytes": 7191005,
+      "sha256": "bb8f80a79feb4f6277d9c59ae9dfeaf820b384dada3491a63f0f09900f28fa38"
+    },
+    {
+      "name": "Loft_SH03_0109-0120.zip",
+      "bytes": 7393432,
+      "sha256": "15c3534c49d87e892553a608088979059b1f4d85453866777cfb02d706a0d516"
+    },
+    {
+      "name": "Loft_SH03_0121-0132.zip",
+      "bytes": 7716384,
+      "sha256": "aee69eb1d48fbaa9d1ff762ea1c554bcb08abd703701c0fc442c03a8b371380e"
+    },
+    {
+      "name": "Loft_SH03_0133-0144.zip",
+      "bytes": 7983011,
+      "sha256": "5ea7c86cf17d259c20d2f97fcb1b963631d97226f25361af5a79fe4770409029"
+    },
+    {
+      "name": "Loft_SH03_0145-0156.zip",
+      "bytes": 8323493,
+      "sha256": "b15f5c5cf4a7e382a1a076c1e59af66e528b3efe4a68e830641c3921353a3c21"
+    },
+    {
+      "name": "Loft_SH03_0157-0168.zip",
+      "bytes": 8805965,
+      "sha256": "964bd809dabd7a5c14d56c18ba686591418913ec2e94230c50f6c94236f58aef"
+    },
+    {
+      "name": "Loft_SH03_0169-0180.zip",
+      "bytes": 9280330,
+      "sha256": "7baa1af5714fa6c84fe99f883fd4d1b1ff550de82c18f7aa10d240baa8d6feaa"
+    },
+    {
+      "name": "Loft_SH03_0181-0192.zip",
+      "bytes": 9854707,
+      "sha256": "777c5f2ffc57dcb2a6e0b22db7fa99c99cec1c65a86eadd76b6e82e381fb2dff"
+    },
+    {
+      "name": "Loft_SH03_0193-0204.zip",
+      "bytes": 10349592,
+      "sha256": "938b81dbd260a46b4340cef0376b10b5648cc6fed4833791bb604dce904ff823"
+    },
+    {
+      "name": "Loft_SH03_0205-0216.zip",
+      "bytes": 10543562,
+      "sha256": "43a63e921f0a396cbb123e8786c348d740240639dd4c2338c7391a0a7319ab7c"
+    },
+    {
+      "name": "Loft_SH03_0217-0228.zip",
+      "bytes": 10438369,
+      "sha256": "703434a4210f0857a87c16ecaf63f0c01ce8595efe519a891f07364e2fde4465"
+    },
+    {
+      "name": "Loft_SH03_0229-0240.zip",
+      "bytes": 10224937,
+      "sha256": "daa3185d192d76e3aefdabba55a4629cdfb6ca9e4d8c0a17f470e45306c6f9c6"
+    }
+  ]
+}
